@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Kisi dan Soal ujicoba",
+  "description": "Aplikasi generator kisi-kisi dan soal untuk jenjang Madrasah Ibtidaiyah (MI) dengan integrasi AI.",
+  "requestFramePermissions": []
+}
